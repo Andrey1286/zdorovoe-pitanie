@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курс по здоровому питанию</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="course-container">
+        <button class="menu-btn" id="menuBtn">☰ Меню</button>
+        
+        <div class="menu-panel" id="menuPanel">
+            <h3>Модули курса</h3>
+            <ul>
+                <li><a href="#" data-slide="1">Приветствие</a></li>
+                <li><a href="#" data-slide="2">Три сферы здоровья</a></li>
+                <li><a href="#" data-slide="3">Макронутриенты</a></li>
+                <li><a href="#" data-slide="4">Белки</a></li>
+                <li><a href="#" data-slide="5">Жиры</a></li>
+                <li><a href="#" data-slide="6">Трансжиры</a></li>
+                <li><a href="#" data-slide="7">Углеводы</a></li>
+                <li><a href="#" data-slide="8">Микронутриенты</a></li>
+                <li><a href="#" data-slide="9">Витамин D</a></li>
+                <li><a href="#" data-slide="10">Железо</a></li>
+            </ul>
+        </div>
+
+        <div class="slide-wrapper">
+            <div class="nav-arrows top">
+                <button class="arrow-btn prev">← Назад</button>
+                <button class="arrow-btn next">Вперёд →</button>
+            </div>
+
+            <div class="slide-content" id="slideContent">
+                <!-- Контент слайда загружается сюда -->
+            </div>
+
+            <div class="nav-arrows bottom">
+                <button class="arrow-btn prev">← Назад</button>
+                <button class="arrow-btn next">Вперёд →</button>
+            </div>
+        </div>
+
+        <div class="progress-indicator" id="progress">Слайд 1 из 10</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
