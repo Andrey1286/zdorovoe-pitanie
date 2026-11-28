@@ -1,5 +1,5 @@
 let currentSlide = 1;
-const totalSlides = 12;
+const totalSlides = 20;
 
 function loadSlide(slideNumber) {
     const slideContent = document.getElementById('slideContent');
