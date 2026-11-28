@@ -1,0 +1,44 @@
+<h1>Добро пожаловать на курс по здоровому питанию!</h1>
+
+<p>Здравствуйте! Рада видеть вас здесь. Этот курс создан для того, чтобы помочь вам разобраться в основах здорового питания без сложных терминов и запутанных правил.</p>
+
+<div class="highlight-box">
+    <p><strong>Важно:</strong> Пожалуйста, укажите ваше имя и фамилию. Они понадобятся для получения сертификата в конце курса.</p>
+</div>
+
+<form id="studentForm" style="margin: 30px 0;">
+    <div style="margin-bottom: 15px;">
+        <label for="firstName" style="display: block; margin-bottom: 5px; font-weight: bold;">Имя:</label>
+        <input type="text" id="firstName" name="firstName" required style="width: 100%; padding: 10px; border: 2px solid #ddd; border-radius: 6px; font-size: 16px;">
+    </div>
+    <div style="margin-bottom: 15px;">
+        <label for="lastName" style="display: block; margin-bottom: 5px; font-weight: bold;">Фамилия:</label>
+        <input type="text" id="lastName" name="lastName" required style="width: 100%; padding: 10px; border: 2px solid #ddd; border-radius: 6px; font-size: 16px;">
+    </div>
+    <button type="submit" style="background: #667eea; color: white; border: none; padding: 12px 30px; border-radius: 8px; cursor: pointer; font-size: 16px;">Сохранить и продолжить</button>
+</form>
+
+<h2>Что вас ждёт в курсе:</h2>
+<ul>
+    <li>Основы макронутриентов и микронутриентов</li>
+    <li>Принципы здорового питания без строгих диет</li>
+    <li>Осознанное питание и работа с пищевым поведением</li>
+    <li>Практические рекомендации для российской семьи</li>
+    <li>PDF с примерами меню на неделю</li>
+</ul>
+
+<p>Курс построен по принципу микрошагов. Мы будем двигаться постепенно, чтобы новые знания легко превращались в устойчивые привычки.</p>
+
+<script>
+document.getElementById('studentForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const firstName = document.getElementById('firstName').value;
+    const lastName = document.getElementById('lastName').value;
+    
+    localStorage.setItem('studentFirstName', firstName);
+    localStorage.setItem('studentLastName', lastName);
+    
+    alert('Спасибо! Ваши данные сохранены. Приятного обучения!');
+    nextSlide();
+});
+</script>
